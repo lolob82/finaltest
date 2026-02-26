@@ -1,0 +1,288 @@
+.commitments-page {
+  min-height: 100vh;
+}
+
+.commitments-hero {
+  background: linear-gradient(135deg, var(--sage-green), var(--earth-brown));
+  color: white;
+  padding: 8rem 2rem 5rem;
+  text-align: center;
+}
+
+.commitments-hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+}
+
+.commitments-hero p {
+  font-size: 1.3rem;
+}
+
+.main-commitments {
+  padding: 5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.commitment-intro {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.commitment-intro h2 {
+  font-size: 2.5rem;
+  color: var(--sage-green);
+  margin-bottom: 1.5rem;
+}
+
+.commitment-intro p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+  color: var(--text-dark);
+}
+
+.commitments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.commitment-card {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s;
+}
+
+.commitment-card:hover {
+  transform: translateY(-10px);
+}
+
+.commitment-icon {
+  font-size: 4rem;
+  color: var(--earth-brown);
+  margin-bottom: 1.5rem;
+}
+
+.commitment-card h3 {
+  color: var(--sage-green);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.commitment-card p {
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.values-section {
+  padding: 5rem 2rem;
+  background: var(--bg-light);
+}
+
+.values-section h2 {
+  font-size: 2.5rem;
+  color: var(--sage-green);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.values-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.value-item {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.value-icon {
+  font-size: 3rem;
+  color: var(--earth-brown);
+  margin-bottom: 1rem;
+}
+
+.value-item h3 {
+  color: var(--sage-green);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.value-item p {
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.certifications-section {
+  padding: 5rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.certifications-section h2 {
+  font-size: 2.5rem;
+  color: var(--sage-green);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.certifications-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.cert-card {
+  background: white;
+  padding: 3rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.cert-badge {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 1.5rem;
+  background: var(--sage-green);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color: white;
+}
+
+.cert-card h3 {
+  color: var(--sage-green);
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.cert-card p {
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.process-section {
+  padding: 5rem 2rem;
+  background: var(--bg-light);
+}
+
+.process-section h2 {
+  font-size: 2.5rem;
+  color: var(--sage-green);
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.process-steps {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.process-step {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.step-number {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1.5rem;
+  background: var(--earth-brown);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.process-step h3 {
+  color: var(--sage-green);
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.process-step p {
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.impact-section {
+  padding: 5rem 2rem;
+  background: var(--sage-green);
+  color: white;
+}
+
+.impact-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.impact-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+}
+
+.impact-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.impact-stat h3 {
+  font-size: 3.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--natural-white);
+}
+
+.impact-stat p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.impact-text {
+  font-size: 1.3rem;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+  font-style: italic;
+}
+
+@media screen and (max-width: 768px) {
+  .commitments-hero h1 {
+    font-size: 2rem;
+  }
+
+  .commitments-grid,
+  .values-grid,
+  .certifications-content,
+  .process-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .impact-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
